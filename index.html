@@ -3,84 +3,215 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>飛鳴りんつ | M3頒布情報</title>
+  <title>飛鳴りんつのホームページ</title>
   <meta name="description" content="飛鳴りんつ M3春2026 頒布情報">
   <style>
     body {
-      margin: 24px auto;
-      padding: 0 16px;
-      max-width: 760px;
-      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
-      line-height: 1.8;
-      color: #111;
-      background: #fff;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Times New Roman", "Yu Mincho", "Hiragino Mincho ProN", serif;
+      line-height: 1.6;
     }
-    h1, h2 {
-      line-height: 1.4;
-      margin: 1.5em 0 0.5em;
-    }
-    p {
-      margin: 0.6em 0;
-    }
-    ul {
-      padding-left: 1.2em;
-    }
-    li {
-      margin: 0.4em 0;
-    }
+
     a {
-      color: #0645ad;
-      word-break: break-all;
+      color: #0000cc;
+      text-decoration: underline;
     }
+
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      position: relative;
+      background-image:
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='140'><text x='10' y='80' font-size='34' fill='%23d8d8d8' fill-opacity='0.55' font-family='Times New Roman' font-style='italic'>LINTZ</text></svg>");
+      background-repeat: repeat;
+    }
+
+    .layout {
+      display: table;
+      width: 100%;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      display: table-cell;
+      width: 150px;
+      background: #d8cf9b;
+      vertical-align: top;
+      border-right: 1px solid #999999;
+      padding: 22px 12px;
+      box-sizing: border-box;
+    }
+
+    .sidebar ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .sidebar li {
+      margin: 18px 0;
+      font-size: 15px;
+    }
+
+    .main {
+      display: table-cell;
+      vertical-align: top;
+      padding: 18px 26px 40px;
+      box-sizing: border-box;
+      background: transparent;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 26px;
+      margin: 18px 0 26px;
+      font-weight: bold;
+    }
+
+    .news-title {
+      text-align: center;
+      font-size: 24px;
+      margin: 10px 0 14px;
+      font-weight: bold;
+    }
+
+    .rule {
+      border-top: 1px solid #777777;
+      margin: 10px 0 18px;
+    }
+
+    .section {
+      max-width: 640px;
+      margin: 0 auto 24px;
+      background: rgba(255,255,255,0.78);
+      padding: 0;
+    }
+
+    .section p {
+      margin: 8px 0;
+      font-size: 18px;
+    }
+
+    .section ul {
+      margin: 8px 0 8px 22px;
+      padding: 0;
+      font-size: 18px;
+    }
+
     .small {
-      font-size: 0.95em;
-      color: #444;
+      font-size: 16px;
     }
-    .box {
-      border: 1px solid #ccc;
-      padding: 12px 14px;
-      margin: 1em 0;
+
+    .warning {
+      color: #cc0000;
+    }
+
+    .footer-link {
+      margin-top: 30px;
+    }
+
+    @media (max-width: 700px) {
+      .layout {
+        display: block;
+      }
+
+      .sidebar {
+        display: block;
+        width: auto;
+        border-right: none;
+        border-bottom: 1px solid #999999;
+      }
+
+      .main {
+        display: block;
+        padding: 16px 18px 36px;
+      }
+
+      .section {
+        max-width: 100%;
+      }
+
+      .section p,
+      .section ul,
+      .sidebar li {
+        font-size: 16px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+
+      .news-title {
+        font-size: 20px;
+      }
     }
   </style>
 </head>
 <body>
-  <h1>飛鳴りんつ M3春2026 頒布情報</h1>
+  <div class="wrap">
+    <div class="layout">
+      <div class="sidebar">
+        <ul>
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="jacket.html">ジャケット画像</a></li>
+          <li><a href="interview.html">インタビュー</a></li>
+          <li><a href="qa.html">Q&amp;A拡張版</a></li>
+          <li><a href="https://www.m3net.jp/" target="_blank" rel="noopener noreferrer">M3公式</a></li>
+        </ul>
+      </div>
 
-  <div class="box">
-    <p><strong>スペース：</strong>V-21a</p>
-    <p><strong>頒布物：</strong>1st Album『Re:nderer』</p>
-    <p><strong>価格：</strong>3,000円</p>
+      <div class="main">
+        <h1>飛鳴りんつのホームページ</h1>
+
+        <div class="section">
+          <div class="news-title">★★★　新譜情報　★★★</div>
+          <div class="rule"></div>
+
+          <p>・1st Album『Re:nderer』</p>
+          <p>・M3春2026　<strong>V-21a</strong></p>
+          <p>・価格　<strong>3,000円</strong></p>
+
+          <div class="rule"></div>
+
+          <p>【製品仕様】</p>
+          <ul>
+            <li>CD作品</li>
+            <li>全10曲収録</li>
+            <li>ブックレット付き</li>
+            <li>DLコード付き</li>
+          </ul>
+
+          <div class="rule"></div>
+
+          <p class="small">
+            ラウド、メタル、エモ、エレクトロ、ラップなどを横断して制作した、
+            飛鳴りんつの“今”を詰め込んだ1st Albumです。
+          </p>
+
+          <div class="rule"></div>
+
+          <p>・<a href="jacket.html">ジャケット画像を開く</a></p>
+          <p>・<a href="interview.html">インタビューを読む</a></p>
+          <p>・<a href="qa.html">ファンブックQ&amp;Aコーナー拡張版を読む</a></p>
+          <p>・<a href="https://www.m3net.jp/" target="_blank" rel="noopener noreferrer">M3公式オンラインカタログ</a></p>
+
+          <div class="rule"></div>
+
+          <p>【関連リンク】</p>
+          <p>・<a href="https://x.com/597_lintz" target="_blank" rel="noopener noreferrer">X（Twitter）</a></p>
+          <p>・<a href="https://www.youtube.com/@597lintz" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+          <p>・<a href="https://example.booth.pm" target="_blank" rel="noopener noreferrer">BOOTH</a></p>
+
+          <div class="rule"></div>
+
+          <p class="warning small">
+            ※このページは会場で見やすいよう、できるだけ軽量に作成しています。
+          </p>
+        </div>
+      </div>
+    </div>
   </div>
-
-  <h2>製品仕様</h2>
-  <ul>
-    <li>CD作品</li>
-    <li>全10曲収録</li>
-    <li>ブックレット付き</li>
-    <li>DLコード付き</li>
-  </ul>
-
-  <p class="small">
-    ラウド、メタル、エモ、エレクトロ、ラップなどを横断して制作した、
-    飛鳴りんつの“今”を詰め込んだ1st Albumです。
-  </p>
-
-  <h2>リンク</h2>
-  <ul>
-    <li><a href="interview.html">インタビュー</a></li>
-    <li><a href="qa.html">ファンブックQ&amp;Aコーナー拡張版</a></li>
-    <li><a href="https://example.com" target="_blank" rel="noopener noreferrer">M3公式オンラインカタログ</a></li>
-  </ul>
-
-  <h2>関連リンク</h2>
-  <ul>
-    <li><a href="https://x.com/597_lintz" target="_blank" rel="noopener noreferrer">X</a></li>
-    <li><a href="https://www.youtube.com/@597lintz" target="_blank" rel="noopener noreferrer">YouTube</a></li>
-    <li><a href="https://example.booth.pm" target="_blank" rel="noopener noreferrer">BOOTH</a></li>
-  </ul>
-
-  <p class="small">
-    このページは会場で見やすいよう、できるだけ軽量に作成しています。
-  </p>
 </body>
 </html>
